@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+    @include('partials.google-tag')
     @php
         $defaultTitle = trim($__env->yieldContent('title')) ?: $siteSettings['site_name'] . ' | Handmade Handicrafts';
         $defaultDescription = trim($__env->yieldContent('meta_description')) ?: 'Discover distinctive handicraft items from Nepal.';
